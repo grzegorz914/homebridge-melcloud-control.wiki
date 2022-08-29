@@ -1,5 +1,8 @@
 Welcome to the homebridge-melcloud-control wiki!
 
+### Plugin install
+* `npm install -g homebridge-melcloud-control`
+
 ### Note
 * The Heat Pump and Energy Recovery Ventilation v0.3.0 is in beta test.
 
