@@ -4,7 +4,6 @@ Welcome to the homebridge-melcloud-control wiki!
 * `npm install -g homebridge-melcloud-control`
 
 ### Note
-* The Heat Pump and Energy Recovery Ventilation v0.3.0 is in beta test.
 
 ### Important changes v0.1.x and above!!!
 * The old plugin and config need to be first removed from Homebridge and HomeKit and added again.
