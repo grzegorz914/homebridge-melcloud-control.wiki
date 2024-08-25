@@ -5,9 +5,18 @@ Welcome to the homebridge-melcloud-control wiki!
 
 ### Note
 
-### Important changes v0.1.x and above!!!
+## Important changes v0.1.x
 * The old plugin and config need to be first removed from Homebridge and HomeKit and added again.
 * The platform name and password properties was changed due collision with same already exist plugins from other developers.
+
+## Important changes v0.4.0
+* Main control mode, buttons and presets need to be configured again!!!
+  
+## Important changes v1
+* After update to v1 and above from v0 the devices need to be added to the Home app again and the old unresponsive remove!!! This devices will be removed from all automations and scenes!!!
+
+## Important changes v2
+* After update to v2 from v1 only RESTFull and MQTT config settings need to be updated in config.
 
 ### Troubleshooting
 * If for some reason the device is not displayed in HomeKit app try this procedure:
