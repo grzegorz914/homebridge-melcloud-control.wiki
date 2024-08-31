@@ -14,7 +14,7 @@ Welcome to the homebridge-melcloud-control wiki!
   * v2.4 and above require upcomming homebridge v2
 * v3 After update to v3 the plugin need to be configured using Config UI X.
   * do not configure it manually, always using Config UI X
-  * required Homebridge 2.0.0 and above
+  * required Homebridge v2.0.0 and above
 
 ### Troubleshooting
 * If for some reason the device is not displayed in HomeKit app try this procedure:
