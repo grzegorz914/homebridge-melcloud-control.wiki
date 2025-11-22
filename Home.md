@@ -16,6 +16,9 @@ Welcome to the homebridge-melcloud-control wiki!
   * do not configure it manually, always using Config UI X
   * required Homebridge v1.8.0 and above
 
+* v4 Added support for MELCloud Home.
+  * v4.1 Changed accessory category for ATA devices, required add accessory to KomeKit again
+
 ### Troubleshooting
 * If for some reason the device is not displayed in HomeKit app try this procedure:
    * Using Config UI:
